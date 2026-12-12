@@ -1,0 +1,26 @@
+{
+  "name": "sme-training-management",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "backup": "node server/backup.js",
+    "build": "vite build client",
+    "dev:client": "vite client",
+    "test": "node --test test/api.test.js"
+  },
+  "dependencies": {
+    "@fontsource/hind-siliguri": "^5.3.1",
+    "@vitejs/plugin-react": "^6.3.1",
+    "bootstrap": "^5.3.3",
+    "express": "^5.3.0",
+    "nodemailer": "^10.6.5",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vite": "^8.4.2"
+  }
+}
